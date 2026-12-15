@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>two</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  </head>
+  <body>
+    <input type="text" id="username" placeholder="username" maxlength="20">
+    <input type="password" id="password" placeholder="password" maxlength="20">
+    <button onclick="ready()">proceed</button>
+    <p id="message"></p>
+    <script>
+      function ready() {
+        let username = document.getElementById("username").value;
+        let password = document.getElementById("password").value;
+        if (username === "auaveryt1sm" && password === "Avery_#2squared") {
+          window.location.href = "https://ihashibami.github.io/website/5448414e4b20594f55/three.html";
+        } else {
+          document.getElementById("message").textContent = "incorrect";
+          window.close();
+        }
+      }
+    </script>
+  </body>
+</html>
