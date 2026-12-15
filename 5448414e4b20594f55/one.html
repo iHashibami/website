@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>one</title>
+  </head>
+  <body>
+    <input type="text" id="n1" placeholder="0" maxlength="2" inputmode="numeric">
+    <input type="text" id="n2" placeholder="0" maxlength="2" inputmode="numeric">
+    <input type="text" id="n3" placeholder="0" maxlength="2" inputmode="numeric">
+    <input type="text" id="n4" placeholder="0" maxlength="2" inputmode="numeric">
+    <button onclick="ready()">proceed</button>
+    <p id="message"></p>
+    <script>
+      function ready() {
+        let n1 = document.getElementById("n1").value;
+        let n2 = document.getElementById("n2").value;
+        let n3 = document.getElementById("n3").value;
+        let n4 = document.getElementById("n4").value;
+
+        if (n1 === "1" && n2 === "9" && n3 === "10" && n4 === "14") {
+          window.location.href = "https://ihashibami.github.io/website/5448414e4b20594f55/two.html";
+        } else {
+          document.getElementById("message").textContent = "incorrect";
+          window.close();
+        }
+      }
+    </script>
+  </body>
+</html>
