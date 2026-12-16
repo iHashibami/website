@@ -46,26 +46,6 @@
             }
         </style>
     </head>
-    <div id="lightbox">
-        <img id="expanded">
-    </div>
-    <script>
-        const lightbox = document.getElementById("lightbox");
-        const expanded = document.getElementById("expanded");
-        document.querySelectorAll("body > img").forEach(img => {
-            img.addEventListener("click", () => {
-                expanded.src = img.src;
-                lightbox.style.display = "flex";
-            });
-        });
-
-        lightbox.addEventListener("click", () => {
-            lightbox.style.display = "none";
-        });
-        expanded.addEventListener("click", event => {
-            event.stopPropagation();
-        });
-    </script>
     <body>
         <h2>1.</h2>
         <h1>sitting by the bridge's bars, wondering why</h1>
@@ -144,5 +124,24 @@
         <h2>16.</h2>
         <h1>?????</h1>
         <p>unreleased</p>
+        <div id="lightbox">
+            <img id="expanded">
+        </div>
+        <script>
+            const lightbox = document.getElementById("lightbox");
+            const expanded = document.getElementById("expanded");
+            document.querySelectorAll("body > img").forEach(img => {
+                img.addEventListener("click", () => {
+                    expanded.src = img.src;
+                    lightbox.style.display = "flex";
+                });
+            });
+            lightbox.addEventListener("click", () => {
+                lightbox.style.display = "none";
+            });
+            expanded.addEventListener("click", event => {
+                event.stopPropagation();
+            });
+        </script>
     </body>
 </html>
